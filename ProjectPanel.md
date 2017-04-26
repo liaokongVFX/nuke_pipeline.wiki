@@ -1,4 +1,4 @@
-##ProjectPanel (工程项目面板插件)
+## ProjectPanel (工程项目面板插件)
 我们可以在nuke的pipeline->ProjectPanel打开我们的工程项目面板。
 ![](https://github.com/liaokongVFX/nuke_pipeline/blob/master/wiki/plugins/ProjectPanel.png)
 
