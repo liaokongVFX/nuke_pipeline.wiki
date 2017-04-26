@@ -6,7 +6,7 @@
 
 下方的进度条显示当前项目完成进度。
 
-点击右上角**编辑**按钮会进入项目进度编辑面板
+点击右上角**编辑**按钮会进入项目进度编辑面板。
 
 (这里加了一个lic文件验证，可以根据自身情况修改ProgressPanel文件夹的ProgressPanel.py中第125行内容，以及configure文件夹中的configure.py的lic路径)
 ![](https://github.com/liaokongVFX/nuke_pipeline/blob/master/wiki/plugins/EditPanel.png)
