@@ -1,5 +1,6 @@
 ## TrayReminder (软件快速启动程序)
 一款短小精悍的轻量级快速启动工具，你可以将常用的的软件拖放到软件窗口中，点击图标实现快速启动，使用起来非常方便快捷！
+（UI使用的是徐国梁大大写的UI）
 ![](https://github.com/liaokongVFX/nuke_pipeline/blob/master/wiki/plugins/TrayReminder.png)
 
 1. 添加软件
