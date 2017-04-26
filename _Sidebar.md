@@ -6,4 +6,4 @@
 2. [项目数据的产生与使用流程](项目数据的产生与使用流程)
 3. [部署](部署)
 4. [使用教程](使用教程)
--[addReadKonb (镜头分配及daliy审核插件)](addReadKonb)
+   + [addReadKonb (镜头分配及daliy审核插件)](addReadKonb)
